@@ -1,0 +1,11 @@
+.next
+node_modules
+dist
+coverage
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+tsconfig.tsbuildinfo
+__pycache__
+*.pyc
